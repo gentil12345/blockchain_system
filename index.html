@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Blockchain Voting DApp</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+</head>
+
+<body>
+
+<h1>Blockchain Voting System</h1>
+
+<button onclick="connectWallet()">Connect MetaMask</button>
+
+<p>
+    Connected Account:
+    <span id="account">Not Connected</span>
+</p>
+
+<hr>
+
+<h2>Add Candidate (Admin Only)</h2>
+<input id="candidateName" placeholder="Enter Candidate Name"/>
+<button onclick="addCandidate()">Add Candidate</button>
+
+<hr>
+
+<h2>Vote Candidate</h2>
+<input id="candidateId" type="number" placeholder="Enter Candidate ID"/>
+<button onclick="vote()">Vote</button>
+
+<hr>
+
+<h2>Results</h2>
+<button onclick="loadCandidates()">Load Results</button>
+
+<div id="results"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
